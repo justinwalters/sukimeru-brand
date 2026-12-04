@@ -1,0 +1,2 @@
+# Preserve the bundled upstream font license byte for byte.
+assets/fonts/OFL.txt -text -whitespace

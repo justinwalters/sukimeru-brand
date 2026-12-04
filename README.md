@@ -1,34 +1,29 @@
-# DecisionInvitation Corporate Identity
+# Sukimeru
 
-The source of truth for the DecisionInvitation identity: strategy, standards, production artwork, editable applications, public brand-center source, validation, and deterministic release kits.
+**Private advice for hard decisions.** Sukimeru helps you ask people with different perspectives, hear their reasons privately and decide how much their advice matters. *From a shrug to a decision.*
 
-## The idea
+![Sukimeru’s approved app icon, wordmark and small-size examples](production/proofs/Sukimeru-icon-proof.png)
 
-**Catalyst of analysis.** DecisionInvitation turns considered input into a clear next move without manufacturing consensus or taking responsibility from the decision owner.
+This is the official Sukimeru brand repository, formerly **DecisionInvitation**. On December 3, 2026, the owner approved the Sukimeru name and the speech-bubble mark with an open check and vermilion point. Version **1.0.0** contains the reusable artwork and reference materials.
 
-The visual system is a **Decision Instrument**. Its negative-space Multipath D, Sora typography, cool instrument palette, aligned inputs, and decisive convergence stand apart from aSUKIra. A tiny Suki Orange dot over the lowercase i is a provenance signal only.
+## Get the artwork
 
-## Start here
+| What you need | Files |
+| --- | --- |
+| Complete kit | [Download the ZIP](https://github.com/justinwalters/sukimeru-brand/releases/download/v1.0.0/sukimeru-brand-1.0.0.zip) · [SHA-256 checksum](https://github.com/justinwalters/sukimeru-brand/releases/download/v1.0.0/sukimeru-brand-1.0.0.zip.sha256) |
+| Logo for a light surface | [Scalable SVG](production/logo/lockup-primary.svg) · [Transparent PNG](production/logo/lockup-primary.png) |
+| Logo for a dark surface | [Reverse SVG](production/logo/lockup-reverse.svg) · [All logo variants](production/logo/) |
+| App icon or favicon | [1024 px PNG](production/icons/app-icon-1024.png) · [SVG master](production/icons/app-icon.svg) · [All sizes](production/icons/) |
+| Brand overview | [One-page visual identity PDF](production/proofs/Sukimeru-identity.pdf) · [Full guidelines](docs/guide.md) |
+| Social, email and product copy | [Social card](production/applications/social-card.png) · [Email header](production/applications/email-header.png) · [Templates](templates/) |
+| Design and development | [Brand manifest](brand-system.json) · [CSS tokens](assets/tokens/sukimeru.css) · [JSON tokens](assets/tokens/sukimeru.json) · [Handoff](docs/AI-HANDOFF.md) |
 
-- `output/pdf/decisioninvitation-identity-manual.pdf` — 16-page executive identity manual
-- `output/pdf/decisioninvitation-neuroinclusive-case-study.pdf` — evidence, product mechanism, competitive landscape, and validation plan
-- `docs/README.md` — complete standards index
-- `production/01-logo/` — outlined SVG, transparent PNG, and PDF masters
-- `templates/applications/` — editable communication specimens
-- `site/` — `/brand` page source
-- `releases/` — checksummed public kits
+## Use and verify
 
-## Status
+The standalone symbol represents a voice followed by a choice. The cut in the bubble reveals the background. Use the supplied 16 px drawing for favicons. In public-facing copy, use **Sukimeru** as one word. Introduce the rename to existing users with “DecisionInvitation is now Sukimeru.”
 
-Version 0.4.0 is a design proposal pending owner review. Local validation proves file integrity, not trademark clearance, owner approval, production print quality, deployment, clinical efficacy, or live-route acceptance.
+Run `npm run build` to prepare the downloadable kit and the [brand reference page](https://github.com/justinwalters/sukimeru-brand/blob/main/site/README.md). Run `npm test` and `npm run validate` before publishing. The [license notice](ASSET-LICENSE.md) covers artwork and the bundled font licenses. Product-site hosting and app-store deployment are separate from publishing this repository.
 
-## Rebuild
+## Earlier identity
 
-```sh
-npm run build
-.venv/bin/python tools/build_manual.py
-.venv/bin/python tools/build_case_study.py
-npm run release
-npm test
-npm run validate
-```
+The [DecisionInvitation archive](https://github.com/justinwalters/sukimeru-brand/blob/main/archive/README.md) preserves the former proposals and the research that informed them. Earlier versioned ZIPs remain available in [releases](https://github.com/justinwalters/sukimeru-brand/blob/main/releases/README.md).

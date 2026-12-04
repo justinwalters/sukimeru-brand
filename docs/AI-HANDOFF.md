@@ -1,24 +1,23 @@
-# AI handoff
+# Handoff for future maintainers
 
-Use these rules when generating DecisionInvitation material.
+Sukimeru 1.0.0 is the active brand system for `justinwalters/sukimeru-brand`. The owner approved the product name and full speech-bubble and check identity on 3 December 2026. The approval covers visual identity and product naming. Adoption on any real product surface, launch timing, public brand-site publication, customer communication, sender identity, domain selection, account operations and existing invitation routing are separate work.
 
-## Non-negotiable identity rules
+## Where to work
 
-1. Treat DecisionInvitation as an independent product, not an aSUKIra theme.
-2. Use Sora, Register, Cobalt, Periwinkle, Optic, and White.
-3. Use Suki Orange only as the tiny lowercase-i dot in the color signature, capped at two percent of a composition.
-4. Build layouts from distinct analytical inputs, implied alignment, and one convergence point.
-5. Keep corners square, alignment exact, and language plain.
-6. Do not invent product capabilities, approvals, certifications, customers, delivery evidence, or acquisition details.
-7. Preserve: “Catalyst of analysis.”, “Better input. Clearer decisions.”, “Ask separately. Decide clearly.”, “A quieter way to decide.”, “There is a decision waiting for a better question.”, and “Invite the perspectives. Keep the responsibility.”
-8. Preserve the existing product homepage wording exactly. Add the neuroinclusive story around it; do not rewrite the verbal foundation.
-9. Treat neuroinclusion as interaction architecture, not a diagnosis badge: orient before asking, state audience and visibility, support asynchronous save-and-return, accept qualified answers, use factual non-shaming reminders, and identify the decision owner and next step.
-10. Say “Designed for minds that do their best thinking with context, time, and a clear next step.” Do not claim treatment, symptom reduction, universal accessibility, or improved decisions without direct product evidence.
+| Need | Source |
+| --- | --- |
+| Name, positioning, usage rules and canonical copy | [Brand guide](guide.md) |
+| Channel examples and copy boundaries | [Channel guidance](channel-guidance.md) |
+| Logo and icon masters, ready-to-use exports and proofs | `production/logo/`, `production/icons/`, `production/proofs/` |
+| Color and identity tokens | `assets/tokens/sukimeru.json`, `assets/tokens/sukimeru.css` |
+| Application artwork, examples and IBM Plex license | `production/applications/`, `templates/`, `assets/fonts/OFL.txt` |
+| Packaging and review | [Contributing](../CONTRIBUTING.md) |
+| Previous DecisionInvitation system | `archive/decisioninvitation-0.4.0/` |
 
-## Reject on sight
+The originating identity kit was `backend/brand-assets/sukimeru/` in the sibling product workspace. Its README records the artwork construction, original copy and research references. Use this repository’s guide for approval status. In a checkout with both repositories available, the sibling product repository’s `PRODUCT.md` records intended behavior. Check the relevant implementation and release verification for actual behavior and adoption.
 
-Reject orange-led palettes, parent-brand fonts, cream/navy editorial pages, typed `Di` substitutes, soft SaaS gradients, rounded card clouds, checkmark symbols, speech bubbles, and decorative data visualizations. Preserve the bespoke Multipath D: five open input terminals aligned on an implied spine, two heavy outer paths, three thin internal paths, and one shared convergence point. Generated material must remain understandable when the logo and orange dot are removed.
+## Research, implementation and rollout
 
-## Product implementation gate
+The archived neuroinclusive design case study is background research. Treat proposed mechanisms as hypotheses and confirm current behavior and evidence before stating accessibility, privacy or outcome claims. Review proof images for artwork and layout. Verify product features on the relevant product surface. Report asset generation, local validation, publication and verified live adoption at their respective stages.
 
-Before promoting “neuroinclusive by design,” test the implemented interaction with paid neurodivergent participants. Record comprehension, completion, interruption recovery, clarification requests, representation of dissent and conditions, perceived cognitive load, time to a recorded next move, and accessibility failures. See `docs/research/neuroinclusive-decision-design-case-study.md` and `docs/decisions/0005-neuroinclusive-decision-design.md`.
+Use DecisionInvitation for historical references and the approved first-encounter transition wording. Keep the current Sukimeru kit as the source for new work. Questions about public naming, migration and launch belong in an explicitly authorized adoption task.

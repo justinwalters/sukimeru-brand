@@ -1,27 +1,16 @@
-# Contributing to the identity
+# Contributing to Sukimeru brand
 
-Start with `AGENTS.md`. Work from a brief and state the system version. The current release candidate is a design proposal; contribution is permitted, and approval is not implied.
+Start with the [brand guide](docs/guide.md) and [channel guidance](docs/channel-guidance.md). Update the canonical guidance and any affected assets, tokens or proofs together. Use `production/logo/` and `production/icons/` for active artwork and `assets/tokens/` for matching token files. Keep the DecisionInvitation archive available for historical reference.
 
-## A useful change
+From the repository root, use the package scripts for the work you changed.
 
-Describe the communication problem, audience, artifact, and intended action before choosing a style. Identify which product statement supports the copy. A new channel should adapt a documented principle rather than introduce a competing identity.
+```sh
+npm run build
+npm run validate
+npm test
+npm run release
+```
 
-Keep source changes reviewable. Edit vector masters, token sources, and templates, then rebuild derived files. A manually corrected export will be lost on regeneration. Give assets descriptive names; include variant and dimensions where useful. Keep temporary work outside the release download.
+Build the derived material first. Check validation and tests before packaging. Review changed artwork at its intended sizes, including light and dark contexts and the smallest icon. For copy or layout, check accessible names, keyboard access, responsive layout and whether statements match the evidence. Update the change log and include the current version and affected files in the handoff.
 
-## Review requirements
-
-| Change | Review evidence |
-| --- | --- |
-| Copy or channel adaptation | Relevant brief, actual destination, supported claim, accessible alternative |
-| Mark or typography | Dated decision, source comparison, small-size and one-color proof, affected consumer list |
-| Palette or semantic token | Dated decision, contrast results, light/dark examples, consumer impact |
-| Application specimen | Fixture label, product-truth check, relevant screen and state |
-| Release | File manifest, rebuild/validation result, representative visual proof, publication state |
-
-Update `CHANGELOG.md` for a material change and the team's private adoption ledger for a consumer update. Start from `docs/adoption-register-template.md`; do not commit private receipts or automatically publish the completed ledger. Record exceptions with their exact asset, audience, reason, owner, and expiry. Exceptions are local; they do not silently amend the system.
-
-## Release naming
-
-Version as `major.minor.patch`. During `0.x`, a new creative direction increments the minor version; corrections and additional exports increment the patch. After approval, changes to recognizable identity, mark geometry, primary palette, or type roles increment the major version. Keep a dated decision with every recognizable change.
-
-A preview may be shared to review the work. Label it “Identity proposal · 0.4.0” until the user approves a release. Hosting a preview does not certify product features, clinical outcomes, accessibility conformance, or public marketing claims.
+The release command prepares local brand artifacts. Coordinate authorization separately for publishing or applying the brand to live product surfaces. Keep asset rights and source attribution with distributions.

@@ -1,60 +1,164 @@
 <!doctype html>
 <html lang="en">
 <head>
-  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-  <meta name="theme-color" content="#211B2B"><meta name="description" content="DecisionInvitation identity standards. Catalyst of analysis.">
-  <title>Identity & resources — DecisionInvitation</title>
-  <link rel="icon" href="/brand-assets/production/02-digital/favicon.ico"><link rel="stylesheet" href="/brand.css"><style>.decision-field{gap:24px}.field-label.output{text-align:right}.decision-field .field-mark{position:absolute;inset:14% 10% auto 14%;width:72%;height:68%;object-fit:contain}.asset-item[hidden]{display:none!important}</style><script src="/brand.js" defer></script>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#FFFCF7">
+  <meta name="description" content="Sukimeru’s identity, voice and production artwork.">
+  <title>Sukimeru Brand Guide</title>
+  <link rel="icon" href="brand-assets/production/icons/favicon-16.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="brand-assets/production/icons/icon-180.png">
+  <link rel="stylesheet" href="brand-assets/assets/tokens/sukimeru.css">
+  <link rel="stylesheet" href="brand.css">
+  <script src="brand.js" defer></script>
 </head>
 <body>
-<a class="skip" href="#main">Skip to identity guide</a>
-<header class="masthead"><a href="/" aria-label="DecisionInvitation home"><img src="/brand-assets/production/01-logo/svg/di-lockup-primary.svg" alt="DecisionInvitation"></a><nav aria-label="Brand guide"><a href="#system">System</a><a href="#neuroinclusive">Design</a><a href="#identity">Identity</a><a href="#voice">Voice</a><a class="nav-action" href="#resources">Resources ↗</a></nav></header>
-<main id="main">
-  <section class="hero">
-    <div class="hero-copy"><p class="signal">CORPORATE IDENTITY / 0.4.0</p><h1>Catalyst<br>of analysis.</h1><p class="hero-lead">Analysis should move a decision forward.<br>Not keep it standing still.</p><a href="#system">Enter the system ↓</a></div>
-    <div class="decision-field" aria-label="Independent perspectives cross a commitment threshold and create forward motion">
-      <span class="field-label">INDEPENDENT INPUT</span><span class="field-label output">RESPONSIBLE MOTION</span>
-      <img class="field-mark" src="/brand-assets/production/01-logo/svg/di-mark-reverse.svg" alt="Multipath D with a lowercase i and orange dot">
-      <p>Separate perspectives remain intact.<br>The decision creates direction.</p>
-    </div>
-  </section>
-  <div class="status-rail"><span>STATUS / PROPOSAL</span><span>OWNER REVIEW PENDING</span><span>PUBLIC STANDARD / DECISIONINVITATION.COM/BRAND</span></div>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="masthead wrap" id="top">
+    <a class="home" href="#top"><img src="brand-assets/production/logo/lockup-primary.svg" alt="Sukimeru" width="557" height="107"></a>
+    <nav aria-label="Brand guide">
+      <a href="#identity">Identity</a>
+      <a href="#color">Color</a>
+      <a href="#type">Type</a>
+      <a href="#voice">Voice</a>
+      <a href="#resources">Resources</a>
+    </nav>
+  </header>
+  <main id="main" tabindex="-1">
+    <section class="hero wrap" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <h1 id="hero-title">From a shrug<br>to a decision.</h1>
+        <p>Private advice for hard decisions.</p>
+        <a class="button" href="brand-assets/releases/sukimeru-brand-1.0.0.zip" download>Download brand kit</a>
+      </div>
+      <div class="hero-art">
+        <img src="brand-assets/production/logo/symbol-reverse.svg" alt="A speech bubble with an open check and a vermilion endpoint" width="122" height="116">
+      </div>
+    </section>
 
-  <section id="system" class="section premise"><div class="section-tag">WHY IT EXISTS</div><div><h2>Better input.<br>Clearer decisions.</h2><p class="lead">The opposite of paralysis isn’t haste. It’s a useful way forward.</p><p>DecisionInvitation helps a decision owner frame a question, invite people privately, and understand the reasoning behind each response—without a meeting, a group thread, or the loudest voice winning.</p></div></section>
-  <section class="sequence" aria-label="Brand operating principles"><article><span>ASK</span><h3>Make room for thinking.</h3><p>Invite a perspective before the group has a chance to shape it.</p></article><article><span>UNDERSTAND</span><h3>Make reasoning useful.</h3><p>Surface positions, assumptions, context, and unresolved questions.</p></article><article><span>DECIDE</span><h3>Keep the responsibility.</h3><p>Bring perspectives together. The decision stays with the person making it.</p></article></section>
+    <section class="section wrap" id="identity" aria-labelledby="identity-title">
+      <div class="section-heading">
+        <h2 id="identity-title">Identity</h2>
+        <p>The speech bubble holds the advice people offer. The open check leads to a vermilion point, where the owner makes the call.</p>
+      </div>
+      <figure class="logo-figure">
+        <div class="logo-stage" id="logo-stage" data-variant="primary">
+          <img id="logo-preview" src="brand-assets/production/logo/lockup-primary.svg" alt="Sukimeru primary horizontal logo" width="557" height="107">
+        </div>
+        <figcaption class="logo-controls">
+          <div class="segmented" role="group" aria-label="Horizontal logo variant" hidden data-enhanced>
+            <button type="button" data-variant="primary" aria-pressed="true">Primary</button>
+            <button type="button" data-variant="reverse" aria-pressed="false">Reverse</button>
+            <button type="button" data-variant="ink" aria-pressed="false">Ink</button>
+            <button type="button" data-variant="white" aria-pressed="false">White</button>
+          </div>
+          <a id="logo-download" href="brand-assets/production/logo/lockup-primary.svg" download>Download primary SVG</a>
+        </figcaption>
+      </figure>
+      <dl class="identity-rules">
+        <div><dt>Clear space</dt><dd>Leave at least the height of the lowercase <strong>u</strong> around the horizontal logo.</dd></div>
+        <div><dt>Minimum width</dt><dd>Use the full-color horizontal logo at 120 px wide or larger. For a tiny square, use the dedicated icon.</dd></div>
+        <div><dt>Background</dt><dd>Use the primary logo on Paper and the reverse logo on Ink Navy. The surface shows through the open check.</dd></div>
+      </dl>
+    </section>
 
-  <section id="neuroinclusive" class="neuroinclusive"><div class="section-tag">NEUROINCLUSIVE BY DESIGN</div><div><h2>Different minds need different conditions for contributing.</h2><p class="neuro-lead">Designed for minds that do their best thinking with context, time, and a clear next step.</p><p>DecisionInvitation’s neuroinclusive promise is structural, not clinical: one bounded question, independent response time, visible conditions, resumable progress, and an accountable next step. Those choices are designed to reduce avoidable cognitive and social load. They do not diagnose, treat, or guarantee a better outcome.</p><a href="/brand-assets/output/pdf/decisioninvitation-neuroinclusive-case-study.pdf">Read the evidence and market case ↓</a></div></section>
-  <section class="neuro-grid" aria-label="Neuroinclusive design principles"><article><span>CONTEXT</span><h3>Orient before asking.</h3><p>Show the question, purpose, audience, visibility, effort, and deadline before someone begins.</p></article><article><span>TIME</span><h3>Let thought be resumable.</h3><p>Support independent, asynchronous contribution with clear state, save-and-return, and factual reminders.</p></article><article><span>NEXT STEP</span><h3>Make conditions useful.</h3><p>Treat “yes, if,” “not yet,” and “I need this fact” as decision data—not failure to choose.</p></article><article><span>AGENCY</span><h3>Keep the call human.</h3><p>The system clarifies perspectives. The named decision owner remains responsible for the consequence.</p></article></section>
+    <section class="section wrap" id="color" aria-labelledby="color-title">
+      <div class="section-heading">
+        <h2 id="color-title">Color</h2>
+        <p>Use Ink Navy on Paper. Reserve Vermilion for the two signature points in the full-color horizontal logo.</p>
+      </div>
+      <ul class="palette">
+        <li>
+          <div class="swatch ink" aria-hidden="true"></div>
+          <div class="swatch-label"><span>Ink Navy <code>#042747</code></span><button type="button" data-copy="#042747" aria-label="Copy Ink Navy hex value" hidden data-enhanced>Copy hex</button></div>
+        </li>
+        <li>
+          <div class="swatch paper" aria-hidden="true"></div>
+          <div class="swatch-label"><span>Paper <code>#FFFCF7</code></span><button type="button" data-copy="#FFFCF7" aria-label="Copy Paper hex value" hidden data-enhanced>Copy hex</button></div>
+        </li>
+        <li>
+          <div class="swatch vermilion" aria-hidden="true"></div>
+          <div class="swatch-label"><span>Vermilion <code>#D54B1E</code></span><button type="button" data-copy="#D54B1E" aria-label="Copy Vermilion hex value" hidden data-enhanced>Copy hex</button></div>
+        </li>
+      </ul>
+      <p id="copy-status" class="copy-status" role="status"></p>
+    </section>
 
-  <section id="identity" class="section identity"><div class="section-tag">THE MULTIPATH D</div><div><h2>Many inputs.<br>One point.</h2><p class="lead">The post is absent. The D is unmistakable.</p><p>Five independent inputs begin on one invisible axis and converge at a single decision point. Their aligned openings let the eye complete the missing spine. The lowercase i makes the signature specific; its orange dot is a quiet provenance cue for those who know where to look.</p></div></section>
-  <div class="logo-stage" id="logo-stage" data-theme="primary"><span>PRIMARY / HORIZONTAL SIGNATURE</span><img id="logo-preview" src="/brand-assets/production/01-logo/svg/di-lockup-primary.svg" alt="DecisionInvitation primary logo"><small>Outlined vector artwork / Sora construction</small></div>
-  <div class="controls"><div role="group" aria-label="Logo background"><button data-theme="primary" aria-pressed="true">Optic</button><button data-theme="reverse" aria-pressed="false">Register</button><button data-theme="ink" aria-pressed="false">One color</button></div><a id="current-logo-download" href="/brand-assets/production/01-logo/svg/di-lockup-primary.svg" download>Download SVG ↓</a></div>
-  <section class="mark-grid"><article><img src="/brand-assets/production/01-logo/svg/di-mark-primary.svg" alt="Multipath D symbol"><h3>Protect the absence.</h3><p>Never draw the spine. Keep all five inputs aligned, visibly separate, and aimed at the same point. Preserve 32 source units clear on every side.</p></article><article class="dark"><img src="/brand-assets/production/01-logo/svg/di-mark-reverse.svg" alt="Reverse Multipath D symbol"><h3>Orange is provenance.</h3><p>It belongs only on the lowercase i dot. Never exceed two percent of a composition or use orange as interface hierarchy.</p></article><article><div class="micro"><img src="/brand-assets/production/02-digital/di-icon-16.png" alt="16 pixel icon"><img src="/brand-assets/production/02-digital/di-icon-32.png" alt="32 pixel icon"><img src="/brand-assets/production/02-digital/di-icon-48.png" alt="48 pixel icon"></div><h3>Exact at every scale.</h3><p>Use the micro master from 16–32 px. Use the full mark at 24 px and above.</p></article></section>
+    <section class="section wrap" id="type" aria-labelledby="type-title">
+      <div class="section-heading">
+        <h2 id="type-title">Type</h2>
+        <p>The outlined wordmark pairs IBM Plex Sans Regular for <strong>Suki</strong> with Light for <strong>meru</strong>.</p>
+      </div>
+      <div class="specimen">
+        <img class="specimen-wordmark" src="brand-assets/production/logo/wordmark-primary.svg" alt="Sukimeru wordmark">
+        <div class="specimen-live">
+          <p id="type-output">Whose advice could change your mind?</p>
+          <div class="specimen-controls" hidden data-enhanced>
+            <label for="type-input">Try your own line</label>
+            <div class="input-row">
+              <input type="text" id="type-input" maxlength="100">
+              <button type="button" id="type-reset">Reset</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
 
-  <section id="color" class="section"><div class="section-tag">COLOR SYSTEM</div><div><h2>Clarity with voltage.</h2><p class="lead">Register holds the reasoning. Cobalt creates direction. Periwinkle opens the field. Optic keeps the instrument legible.</p></div></section>
-  <div class="palette"><button class="register" data-copy="#211B2B"><span>Register</span><b>#211B2B</b></button><button class="cobalt" data-copy="#3346C8"><span>Cobalt</span><b>#3346C8</b></button><button class="periwinkle" data-copy="#C3CCFF"><span>Periwinkle</span><b>#C3CCFF</b></button><button class="optic" data-copy="#F7F8FF"><span>Optic</span><b>#F7F8FF</b></button><button class="orange" data-copy="#D54B1E"><span>Lineage point</span><b>#D54B1E</b></button></div><p id="copy-status" class="sr-only" role="status" aria-live="polite"></p>
+    <section class="voice" id="voice" aria-labelledby="voice-title">
+      <div class="wrap voice-inner">
+        <div class="section-heading">
+          <h2 id="voice-title">Voice</h2>
+          <p>Ask people who know the issue and people who will live with the outcome. See where their answers differ, read why, and decide how much each perspective matters.</p>
+        </div>
+        <dl class="voice-examples">
+          <div><dt>Homepage</dt><dd>Whose advice could change your mind?</dd></div>
+          <div><dt>Guest invitation</dt><dd>Jordan would value your advice on the June launch. You know the handover schedule. What would make June workable?</dd></div>
+          <div><dt>Results</dt><dd>2 of 2 advisers replied. The headcount is tied. With the weights you assigned, June has 75% support.</dd></div>
+        </dl>
+        <p class="name-note">Write <strong>Sukimeru</strong> as one word with an initial capital S. Say it in four beats, <em>su · ki · me · ru</em>. The coined name joins the idea of a shrug with <em>kimeru</em>, to decide.</p>
+      </div>
+    </section>
 
-  <section id="type" class="section"><div class="section-tag">TYPE SYSTEM / SORA</div><div><h2>One voice.<br>No costume changes.</h2><p class="lead">Sora is technical without becoming mechanical. One family handles ideas, interfaces, records, and instructions.</p></div></section>
-  <div class="type-lab"><div><span>REGULAR 400 / DISPLAY</span><p id="type-output">Ask separately.<br>Decide clearly.</p></div><label for="type-input">Test the voice</label><div class="input-row"><input id="type-input" maxlength="100" placeholder="Write a better question…"><button id="type-reset" type="button">Reset</button></div><a href="/brand-assets/releases/decisioninvitation-webfonts-0.4.0.zip" download>Download licensed Sora files ↓</a></div>
-
-  <section id="voice" class="voice"><div><span>VOICE PRINCIPLE</span><h2>There is a decision waiting for a better question.</h2></div><div><p>We sound like someone who respects your judgment and knows how to help. No manufactured urgency. No claims that software can make responsibility disappear.</p><article><s>Submit your required input.</s><strong>We’d value your perspective.</strong></article><article><s>The right answer, automatically.</s><strong>Understand the reasoning. Make the call.</strong></article></div></section>
-  <blockquote>Invite the perspectives.<br>Keep the responsibility.</blockquote>
-
-  <section id="resources" class="resources"><div class="resource-head"><div><span>PRODUCTION RESOURCES</span><h2>Use the right file.</h2></div><a class="button" href="/brand-assets/releases/decisioninvitation-brand-0.4.0.zip" download>Download complete identity ↓</a></div>
-    <div class="asset-toolbar"><div role="group" aria-label="Filter resources"><button data-filter="all" aria-pressed="true">All</button><button data-filter="logos">Logos</button><button data-filter="standards">Standards</button><button data-filter="templates">Templates</button><button data-filter="digital">Digital</button></div><span id="asset-count">9 resources</span></div>
-    <div class="asset-list">
-      <a class="asset-item" data-category="logos" href="/brand-assets/releases/decisioninvitation-logos-0.4.0.zip" download><span>01</span><div><h3>Logo production kit</h3><p>Multipath D, wordmark and lockups</p></div><b>SVG · PNG · PDF ↓</b></a>
-      <a class="asset-item" data-category="logos" href="/brand-assets/production/01-logo/svg/di-mark-primary.svg" download><span>02</span><div><h3>Multipath D</h3><p>Primary outlined vector master</p></div><b>SVG ↓</b></a>
-      <a class="asset-item" data-category="standards" href="/brand-assets/output/pdf/decisioninvitation-identity-manual.pdf" download><span>03</span><div><h3>Corporate identity manual</h3><p>Strategy, standards and stewardship</p></div><b>PDF ↓</b></a>
-      <a class="asset-item" data-category="standards" href="/brand-assets/docs/README.md" download><span>04</span><div><h3>Standards library</h3><p>Detailed implementation guidance</p></div><b>MD ↓</b></a>
-      <a class="asset-item" data-category="templates" href="/brand-assets/releases/decisioninvitation-templates-0.4.0.zip" download><span>05</span><div><h3>Application templates</h3><p>Briefs, correspondence and presentation</p></div><b>HTML · CSS ↓</b></a>
-      <a class="asset-item" data-category="digital" href="/brand-assets/releases/decisioninvitation-webfonts-0.4.0.zip" download><span>06</span><div><h3>Sora font kit</h3><p>Original licensed font files</p></div><b>WOFF2 · TTF ↓</b></a>
-      <a class="asset-item" data-category="digital" href="/brand-assets/assets/tokens/decisioninvitation.tokens.json" download><span>07</span><div><h3>Design tokens</h3><p>Primitive, semantic and component values</p></div><b>JSON ↓</b></a>
-      <a class="asset-item" data-category="standards" href="/brand-assets/releases/manifest.json" download><span>08</span><div><h3>Release manifest</h3><p>Roles, dimensions and SHA-256 records</p></div><b>JSON ↓</b></a>
-      <a class="asset-item" data-category="standards" href="/brand-assets/output/pdf/decisioninvitation-neuroinclusive-case-study.pdf" download><span>09</span><div><h3>Neuroinclusive decision design</h3><p>Research case, competitive landscape, requirements, and claims boundary</p></div><b>PDF ↓</b></a>
-    </div><aside><strong>Proposal 0.4.0 / owner review pending.</strong> Product language remains stable; the visual system and neuroinclusive design position are intentionally new. Publication does not imply clinical validation, accessibility conformance, trademark clearance, or print approval. <a href="https://github.com/justinwalters/decisioninvitation-brand">Source repository ↗</a></aside>
-  </section>
-  <section class="closing"><span>DECISIONINVITATION</span><h2>Ask separately.<br>Decide clearly.</h2><a href="/">Explore the product ↗</a></section>
-</main>
-<footer><img src="/brand-assets/production/01-logo/svg/di-mark-primary.svg" alt="Multipath D"><span>IDENTITY 0.4.0 / PROPOSAL</span><a href="#main">TOP ↑</a><small>Ask separately. Decide clearly.</small></footer>
-</body></html>
+    <section class="section wrap" id="resources" aria-labelledby="resources-title">
+      <div class="section-heading">
+        <h2 id="resources-title">Resources</h2>
+        <p>Download the approved production artwork, identity proofs and design tokens.</p>
+      </div>
+      <div class="resource-toolbar">
+        <div class="segmented" role="group" aria-label="Filter resources" hidden data-enhanced>
+          <button type="button" data-filter="all" aria-pressed="true">All</button>
+          <button type="button" data-filter="logos" aria-pressed="false">Logos</button>
+          <button type="button" data-filter="icons" aria-pressed="false">Icons</button>
+          <button type="button" data-filter="applications" aria-pressed="false">Applications</button>
+          <button type="button" data-filter="reference" aria-pressed="false">Reference</button>
+          <button type="button" data-filter="tokens" aria-pressed="false">Tokens</button>
+        </div>
+        <p id="asset-count" role="status" hidden data-enhanced></p>
+      </div>
+      <ul class="asset-list">
+        <li data-category="logos"><a href="brand-assets/production/logo/lockup-primary.svg" download><span>Primary horizontal logo</span><span>SVG</span></a></li>
+        <li data-category="logos"><a href="brand-assets/production/logo/lockup-primary.png" download><span>Primary horizontal logo</span><span>PNG</span></a></li>
+        <li data-category="logos"><a href="brand-assets/production/logo/lockup-reverse.png" download><span>Reverse horizontal logo</span><span>PNG</span></a></li>
+        <li data-category="logos"><a href="brand-assets/production/logo/wordmark-primary.svg" download><span>Primary wordmark</span><span>SVG</span></a></li>
+        <li data-category="logos"><a href="brand-assets/production/logo/symbol.svg" download><span>Primary symbol</span><span>SVG</span></a></li>
+        <li data-category="icons"><a href="brand-assets/production/icons/app-icon.svg" download><span>App icon master</span><span>SVG</span></a></li>
+        <li data-category="icons"><a href="brand-assets/production/icons/app-icon-1024.png" download><span>App icon (1024 px)</span><span>PNG</span></a></li>
+        <li data-category="icons"><a href="brand-assets/production/icons/favicon-16.svg" download><span>Favicon master (16 px)</span><span>SVG</span></a></li>
+        <li data-category="applications"><a href="brand-assets/production/applications/social-card.png" download><span>Social card</span><span>PNG</span></a></li>
+        <li data-category="applications"><a href="brand-assets/production/applications/email-header.png" download><span>Email header</span><span>PNG</span></a></li>
+        <li data-category="reference"><a href="brand-assets/production/proofs/Sukimeru-identity.pdf" download><span>Identity sheet</span><span>PDF</span></a></li>
+        <li data-category="reference"><a href="brand-assets/production/proofs/Sukimeru-identity.png" download><span>Identity sheet</span><span>PNG</span></a></li>
+        <li data-category="reference"><a href="brand-assets/production/proofs/Sukimeru-icon-proof.png" download><span>Small icon proof</span><span>PNG</span></a></li>
+        <li data-category="tokens"><a href="brand-assets/assets/tokens/sukimeru.json" download><span>Design tokens</span><span>JSON</span></a></li>
+        <li data-category="tokens"><a href="brand-assets/assets/tokens/sukimeru.css" download><span>Design tokens</span><span>CSS</span></a></li>
+      </ul>
+      <a class="button resource-download" href="brand-assets/releases/sukimeru-brand-1.0.0.zip" download>Download brand kit</a>
+    </section>
+  </main>
+  <footer class="footer wrap">
+    <img src="brand-assets/production/logo/lockup-primary.svg" alt="Sukimeru" width="557" height="107">
+    <p>Brand guide · 1.0.0</p>
+    <a href="#top">Back to top</a>
+  </footer>
+</body>
+</html>

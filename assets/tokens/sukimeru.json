@@ -1,0 +1,7 @@
+{
+  "name": "Sukimeru",
+  "version": "1.0.0",
+  "color": {"ink": "#042747", "paper": "#FFFCF7", "vermilion": "#D54B1E"},
+  "typography": {"family": "IBM Plex Sans", "regular": 400, "light": 300},
+  "logo": {"minimumLockupWidthPx": 120, "clearSpace": "height of the lowercase u", "dotRole": "signature only"}
+}

@@ -1,39 +1,78 @@
-'use strict';
-const themes = document.querySelectorAll('[data-theme]');
-themes.forEach(button => button.addEventListener('click', () => {
-  const theme = button.dataset.theme;
-  const path = `/brand-assets/production/01-logo/svg/di-lockup-${theme}.svg`;
-  document.querySelector('#logo-stage').dataset.theme = theme;
-  document.querySelector('#logo-preview').src = path;
-  document.querySelector('#logo-preview').alt = `DecisionInvitation ${theme} logo`;
-  document.querySelector('#current-logo-download').href = path;
-  themes.forEach(item => item.setAttribute('aria-pressed', String(item === button)));
-}));
-const filters = document.querySelectorAll('[data-filter]');
-filters.forEach(button => button.addEventListener('click', () => {
-  let count = 0;
-  document.querySelectorAll('.asset-item').forEach(item => {
-    item.hidden = button.dataset.filter !== 'all' && item.dataset.category !== button.dataset.filter;
-    if (!item.hidden) count++;
+const logoStage = document.querySelector("#logo-stage");
+const logoPreview = document.querySelector("#logo-preview");
+const logoDownload = document.querySelector("#logo-download");
+const logoButtons = document.querySelectorAll("button[data-variant]");
+
+function selectButton(buttons, selected) {
+  buttons.forEach((button) => {
+    button.setAttribute("aria-pressed", String(button === selected));
   });
-  filters.forEach(item => item.setAttribute('aria-pressed', String(item === button)));
-  document.querySelector('#asset-count').textContent = `${count} resource${count === 1 ? '' : 's'}`;
-}));
-const input = document.querySelector('#type-input');
-const output = document.querySelector('#type-output');
-input.addEventListener('input', () => { output.textContent = input.value || 'Ask separately. Decide clearly.'; });
-document.querySelector('#type-reset').addEventListener('click', () => {
-  input.value = '';
-  output.replaceChildren('Ask separately.', document.createElement('br'), 'Decide clearly.');
-  input.focus();
+}
+
+logoButtons.forEach((button) => {
+  button.addEventListener("click", () => {
+    const variant = button.dataset.variant;
+    const source = `brand-assets/production/logo/lockup-${variant}.svg`;
+
+    selectButton(logoButtons, button);
+    logoStage.dataset.variant = variant;
+    logoPreview.src = source;
+    logoPreview.alt = `Sukimeru ${variant} horizontal logo`;
+    logoDownload.href = source;
+    logoDownload.textContent = `Download ${variant} SVG`;
+  });
 });
-document.querySelectorAll('[data-copy]').forEach(button => button.addEventListener('click', async () => {
-  const status = document.querySelector('#copy-status');
-  try {
-    await navigator.clipboard.writeText(button.dataset.copy);
-    status.textContent = `Copied ${button.dataset.copy}.`;
-    const original = button.lastElementChild.innerHTML;
-    button.lastElementChild.textContent = 'Copied ✓';
-    window.setTimeout(() => { button.lastElementChild.innerHTML = original; }, 1600);
-  } catch { status.textContent = `Copy unavailable. Color value: ${button.dataset.copy}.`; }
-}));
+
+const copyStatus = document.querySelector("#copy-status");
+document.querySelectorAll("button[data-copy]").forEach((button) => {
+  button.addEventListener("click", async () => {
+    const color = button.dataset.copy;
+    try {
+      await navigator.clipboard.writeText(color);
+      copyStatus.textContent = `Copied ${color}.`;
+    } catch {
+      copyStatus.textContent = `Clipboard access is unavailable. Select ${color} and copy it manually.`;
+    }
+  });
+});
+
+const typeInput = document.querySelector("#type-input");
+const typeOutput = document.querySelector("#type-output");
+const defaultSpecimen = typeOutput.textContent;
+
+typeInput.addEventListener("input", () => {
+  typeOutput.textContent = typeInput.value.trim() || defaultSpecimen;
+});
+
+document.querySelector("#type-reset").addEventListener("click", () => {
+  typeInput.value = "";
+  typeOutput.textContent = defaultSpecimen;
+  typeInput.focus();
+});
+
+const assetCount = document.querySelector("#asset-count");
+const assetRows = document.querySelectorAll(".asset-list [data-category]");
+const filterButtons = document.querySelectorAll("button[data-filter]");
+
+function updateAssetCount(count) {
+  assetCount.textContent = `${count} ${count === 1 ? "resource" : "resources"}`;
+}
+
+filterButtons.forEach((button) => {
+  button.addEventListener("click", () => {
+    const filter = button.dataset.filter;
+    const visibleRows = [...assetRows].filter((row) => {
+      const matches = filter === "all" || row.dataset.category === filter;
+      row.hidden = !matches;
+      return matches;
+    });
+
+    selectButton(filterButtons, button);
+    updateAssetCount(visibleRows.length);
+  });
+});
+
+updateAssetCount(assetRows.length);
+document.querySelectorAll("[data-enhanced]").forEach((element) => {
+  element.hidden = false;
+});

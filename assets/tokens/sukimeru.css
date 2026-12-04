@@ -1,0 +1,9 @@
+:root {
+  --sukimeru-ink: #042747;
+  --sukimeru-paper: #FFFCF7;
+  --sukimeru-vermilion: #D54B1E;
+  --sukimeru-font-body: "IBM Plex Sans", system-ui, sans-serif;
+  --sukimeru-weight-light: 300;
+  --sukimeru-weight-regular: 400;
+  --sukimeru-min-lockup-width: 120px;
+}

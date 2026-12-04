@@ -1,5 +1,12 @@
 # Changelog
 
+## 1.0.0 · December 3, 2026 · Sukimeru
+
+- Adopted the Sukimeru name and the owner-approved geometric speech bubble with a transparent check and vermilion endpoint.
+- Added the Suki-family wordmark, seven icon sizes, transparent logos, visual proofs, social and email artwork, application templates and licensed IBM Plex Sans fonts.
+- Updated the reference site, identity manifest, machine-readable tokens, versioned kit and offline verification commands.
+- Preserved the DecisionInvitation 0.4.0 source snapshot, earlier downloads and repository history.
+
 ## 0.4.0 — 2026-09-14 — Neuroinclusive decision design
 
 - Added a research-backed product and market case for DecisionInvitation as a neuroinclusive decision instrument.
