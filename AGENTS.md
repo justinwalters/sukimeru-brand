@@ -6,3 +6,7 @@ Read [docs/guide.md](docs/guide.md) first, then [docs/channel-guidance.md](docs/
 - Use active assets under `production/` and tokens under `assets/tokens/`. Use `archive/decisioninvitation-0.4.0/` for historical context.
 - Keep public rollout and implementation claims tied to separate authorization and verified behavior. Preserve approved artwork, source attribution and licensing.
 - Follow [CONTRIBUTING.md](CONTRIBUTING.md) for local build, validation, checks and packaging. Report the actual verification and publication status.
+
+## Identity changes
+
+Follow the [Required identity change order](docs/required-identity-change-order.md) for each change to this identity.
