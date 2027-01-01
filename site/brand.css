@@ -14,11 +14,11 @@
 
 :root {
   --ink: var(--sukimeru-ink, #042747);
-  --paper: var(--sukimeru-paper, #fffcf7);
+  --paper: var(--sukimeru-white, #ffffff);
   --vermilion: var(--sukimeru-vermilion, #d54b1e);
   --line: color-mix(in srgb, var(--ink) 23%, var(--paper));
   --quiet: color-mix(in srgb, var(--ink) 78%, var(--paper));
-  --tint: color-mix(in srgb, var(--ink) 4%, var(--paper));
+  --tint: var(--sukimeru-concrete, #e1e5e7);
   --gutter: clamp(1.25rem, 4.8vw, 5rem);
 }
 
@@ -152,10 +152,11 @@ nav a:hover { text-decoration: underline; }
 dt { margin-bottom: .35rem; font-weight: 600; }
 dd { color: var(--quiet); }
 .palette, .asset-list { list-style: none; padding: 0; margin: 0; }
-.palette { display: grid; grid-template-columns: 1fr 1fr .72fr; gap: 1rem; }
+.palette { display: grid; grid-template-columns: 1fr 1fr 1fr .72fr; gap: 1rem; }
 .swatch { min-height: clamp(5.5rem, 15vw, 12rem); }
 .swatch.ink { background: var(--ink); }
 .swatch.paper { background: var(--paper); border: 1px solid var(--line); }
+.swatch.concrete { background: var(--tint); }
 .swatch.vermilion { background: var(--vermilion); }
 .swatch-label { display: flex; justify-content: space-between; align-items: center; gap: .4rem; padding-top: .55rem; }
 .swatch-label code { display: block; font-size: .87rem; }
@@ -192,7 +193,7 @@ dd { color: var(--quiet); }
   .hero-art { min-height: clamp(12rem, 40vw, 17rem); }
   .section-heading, .specimen { grid-template-columns: 1fr; }
   .identity-rules { grid-template-columns: 1fr; }
-  .palette { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: .45rem; }
+  .palette { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .45rem; }
   .swatch-label { flex-wrap: wrap; }
 }
 

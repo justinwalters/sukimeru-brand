@@ -2,10 +2,11 @@
   "schemaVersion": "2.0",
   "name": "Sukimeru",
   "previousName": "DecisionInvitation",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "releaseStatus": "approved",
   "approvedOn": "2026-12-03",
   "approvalScope": "Product name and the geometric speech-bubble/check identity, including the logo and app icon.",
+  "colorUpdate": {"approvedOn": "2026-12-31", "scope": "White is the main light background and Concrete is the second surface, across the Suki family. Logo shapes, Ink Navy and Vermilion are unchanged."},
   "repository": "https://github.com/justinwalters/sukimeru-brand",
   "publicIdentityPath": "/brand",
   "strategy": {
@@ -40,6 +41,6 @@
     "invitationTemplate": "templates/email-invitation.html",
     "decisionSummaryTemplate": "templates/decision-summary.md",
     "brandCenterSource": "site/index.html",
-    "kit": "releases/sukimeru-brand-1.0.0.zip"
+    "kit": "releases/sukimeru-brand-1.1.0.zip"
   }
 }

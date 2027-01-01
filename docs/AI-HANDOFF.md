@@ -1,6 +1,6 @@
 # Handoff for future maintainers
 
-Sukimeru 1.0.0 is the active brand system for `justinwalters/sukimeru-brand`. The owner approved the product name and full speech-bubble and check identity on 3 December 2026. The approval covers visual identity and product naming. Adoption on any real product surface, launch timing, public brand-site publication, customer communication, sender identity, domain selection, account operations and existing invitation routing are separate work.
+Sukimeru 1.1.0 is the active brand system for `justinwalters/sukimeru-brand`. The owner approved the product name and full speech-bubble and check identity on 3 December 2026, and White with Concrete as the second surface on 31 December 2026. The approval covers visual identity and product naming. Adoption on any real product surface, launch timing, public brand-site publication, customer communication, sender identity, domain selection, account operations and existing invitation routing are separate work.
 
 ## Where to work
 
