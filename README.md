@@ -4,13 +4,13 @@
 
 ![Sukimeru’s approved app icon, wordmark and small-size examples](production/proofs/Sukimeru-icon-proof.png)
 
-This is the official Sukimeru brand repository, formerly **DecisionInvitation**. On December 3, 2026, the owner approved the Sukimeru name and the speech-bubble mark with an open check and vermilion point. Version **1.0.0** contains the reusable artwork and reference materials.
+This is the official Sukimeru brand repository, formerly **DecisionInvitation**. On December 3, 2026, the owner approved the Sukimeru name and the speech-bubble mark with an open check and vermilion point. On December 31, 2026, the owner approved White as the main background with Concrete as the second surface. Version **1.1.0** contains the reusable artwork and reference materials.
 
 ## Get the artwork
 
 | What you need | Files |
 | --- | --- |
-| Complete kit | [Download the ZIP](https://github.com/justinwalters/sukimeru-brand/releases/download/v1.0.0/sukimeru-brand-1.0.0.zip) · [SHA-256 checksum](https://github.com/justinwalters/sukimeru-brand/releases/download/v1.0.0/sukimeru-brand-1.0.0.zip.sha256) |
+| Complete kit | [Download the ZIP](https://github.com/justinwalters/sukimeru-brand/raw/main/releases/sukimeru-brand-1.1.0.zip) · [SHA-256 checksum](https://github.com/justinwalters/sukimeru-brand/raw/main/releases/sukimeru-brand-1.1.0.zip.sha256) |
 | Logo for a light surface | [Scalable SVG](production/logo/lockup-primary.svg) · [Transparent PNG](production/logo/lockup-primary.png) |
 | Logo for a dark surface | [Reverse SVG](production/logo/lockup-reverse.svg) · [All logo variants](production/logo/) |
 | App icon or favicon | [1024 px PNG](production/icons/app-icon-1024.png) · [SVG master](production/icons/app-icon.svg) · [All sizes](production/icons/) |

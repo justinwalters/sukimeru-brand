@@ -1,6 +1,6 @@
 # Sukimeru brand guide
 
-**Version 1.0.0 · Product name and full visual identity approved on 3 December 2026**
+**Version 1.1.0 · Product name and full visual identity approved on 3 December 2026 · White and Concrete approved on 31 December 2026**
 
 **From a shrug to a decision.**
 
@@ -50,15 +50,18 @@ Keep clear space around the horizontal logo equal to the height of its lowercase
 
 | Color | Value | Role |
 | --- | --- | --- |
-| Ink Navy | `#042747` | Primary mark and foreground on Paper |
-| Paper | `#FFFCF7` | Primary light surface |
+| Ink Navy | `#042747` | Primary mark and foreground on White and Concrete |
+| White | `#FFFFFF` | Main light background: pages, fields, the app icon |
+| Concrete | `#E1E5E7` | Second surface: bands, boxes and areas beside White |
 | Vermilion | `#D54B1E` | The check endpoint and lowercase **i** dot |
+
+White comes first and Concrete second. Cream, beige and warm gray surfaces are retired. Ink Navy has a contrast of 15.15:1 on White and 11.95:1 on Concrete. Concrete beside White is a faint edge, so give form fields and controls a visible outline.
 
 Use [JSON tokens](../assets/tokens/sukimeru.json) or [CSS tokens](../assets/tokens/sukimeru.css) for implementation. Keep Vermilion reserved for the two identity points. Use readable text labels for meaning, states and chart series, with contrast checked on the actual surface. Preserve visible keyboard focus and check reflow at narrow widths. Give the logo or standalone linked icon the accessible name **Sukimeru**. When the same link already contains a visible “Sukimeru” label, make its graphic decorative to avoid announcing the name twice. Use selectable text for labels, explanations and results.
 
 ## Family relationship
 
-Ink Navy, Paper and Vermilion connect Sukimeru to the aSUKIra family. Sukimeru has its own geometric silhouette and carries its own signature on product headers, app icons and invitations. Use the family comparison in brand presentations. [aSUKIra parent brand master](https://github.com/justinwalters/asukira-brand/blob/3c2829f058448fc8151c474864415254c0ed8134/production/logo-package-v1/01-master/asukira-mark-master-full-color.svg) · [taSukigap identity decision](https://github.com/justinwalters/tasuki-gap/blob/b2411f0eebbb11a06f8fc5f036f05c954073c3bb/brand-assets/docs/decisions/0003-rename-tasukigap-three-candle-mark.md) · [taSukigap typography](https://github.com/justinwalters/tasuki-gap/blob/b2411f0eebbb11a06f8fc5f036f05c954073c3bb/brand-assets/docs/typography.md)
+Ink Navy, White, Concrete and Vermilion connect Sukimeru to the aSUKIra family. Sukimeru has its own geometric silhouette and carries its own signature on product headers, app icons and invitations. Use the family comparison in brand presentations. [aSUKIra parent brand master](https://github.com/justinwalters/asukira-brand/blob/3c2829f058448fc8151c474864415254c0ed8134/production/logo-package-v1/01-master/asukira-mark-master-full-color.svg) · [taSukigap identity decision](https://github.com/justinwalters/tasuki-gap/blob/b2411f0eebbb11a06f8fc5f036f05c954073c3bb/brand-assets/docs/decisions/0003-rename-tasukigap-three-candle-mark.md) · [taSukigap typography](https://github.com/justinwalters/tasuki-gap/blob/b2411f0eebbb11a06f8fc5f036f05c954073c3bb/brand-assets/docs/typography.md)
 
 ## Copy to start from
 

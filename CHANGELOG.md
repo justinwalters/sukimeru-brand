@@ -1,5 +1,12 @@
 # Changelog
 
+## 1.1.0 · December 31, 2026 · White first, Concrete second
+
+- The owner made White `#FFFFFF` the main light background and Concrete `#E1E5E7` the second surface. This replaces Paper `#FFFCF7`.
+- Changed the ground of the app icon, favicon, social card, email header and proofs to White, and the light lettering of the reverse logos from cream to White. No shape, size, Ink Navy or Vermilion value changed.
+- Added `white` and `concrete` to the tokens. The CSS name `--sukimeru-paper` remains as another name for White. The JSON key `paper` is gone.
+- Public `/brand` pages and products adopt this version through their own releases.
+
 ## 1.0.0 · December 3, 2026 · Sukimeru
 
 - Adopted the Sukimeru name and the owner-approved geometric speech bubble with a transparent check and vermilion endpoint.
